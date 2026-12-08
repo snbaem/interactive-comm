@@ -343,7 +343,21 @@ pytest
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). The tests block network access.
 
-## Limitations
+## Scope and possible next steps
+
+**Scope.** AI is deliberately limited here. It labels blocks the rules could not, explains
+weak fits, and optionally names shared-text candidates, proposed layouts, variable fields
+and letter purposes. Rules choose the layout, and the AI step is off unless you turn it on.
+
+**Possible next steps** (ideas, not built; how they would work on the platform is
+`UNVERIFIED`):
+
+- **Identify reusable IC fragments.** Shared-text discovery already finds candidate text
+  across a portfolio of letters, and the `fragments` task names it. Mapping a candidate to
+  a real AEM document fragment has not been checked.
+- **Generate draft IC documents.** Build a draft IC document from the chosen layout and the
+  detected fields. Whether draft ICs can be created programmatically is an open question.
+
 
 - Only text-based PDFs work. Scanned or image-only PDFs are reported, not read
   with OCR.
