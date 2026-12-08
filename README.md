@@ -349,19 +349,15 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The tests block network access.
 weak fits, and optionally names shared-text candidates, proposed layouts, variable fields
 and letter purposes. Rules choose the layout, and the AI step is off unless you turn it on.
 
-**Possible next steps** (ideas, not built; how they would work on the platform is
-`UNVERIFIED`):
+**Possible next steps** (ideas, not built and reviewed for practical possibilities.):
 
 - **Identify reusable IC fragments.** Shared-text discovery already finds candidate text
   across a portfolio of letters, and the `fragments` task names it. Mapping a candidate to
   a real AEM document fragment has not been checked.
 - **Generate draft IC documents.** Build a draft IC document from the chosen layout and the
-  detected fields. Whether draft ICs can be created programmatically is an open question.
+  detected fields. We need to explore the AEM MCP connection to see if draft IC can be created.
 - **Suggest data bindings.** The `fields` task already finds variable fields and suggests
   names. A next step is to propose a mapping to a form data model, to be reviewed by a person.
-- **Grow the template set deliberately.** Letters that fit no layout are clustered into draft
-  layout profiles today. These could feed a template review: which layout is missing, and
-  which existing ones overlap.
 - **Rationalize letter types.** Near-duplicate detection and purpose tagging could point to
   letters that can be merged into one template with variable content.
 - **Check the generated output.** A preflight check of letter PDFs (page size, margins,
@@ -370,12 +366,8 @@ and letter purposes. Rules choose the layout, and the AI step is off unless you 
   image contains letter text.
 - **Test data for edge cases.** Generate payloads with long addresses, many lines, missing
   fields and multi-page bodies to try a layout before it goes live.
-- **Plain-language change summaries.** Compare two versions of a template or letter and
-  describe the difference for approvers.
-- **Compare with real output.** Measure how far the local approximation is from actual
-  Interactive Communications output, to learn how much the fit score can be trusted.
-- **Work inside the platform.** A thin component that points at a letter in the DAM, calls
-  an external scoring service and stores the best layout as asset metadata.
+
+
 
 ## Limitations
 
