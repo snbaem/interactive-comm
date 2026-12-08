@@ -85,9 +85,11 @@ makes no outbound calls unless you turn on the AI step. Uploads and results go t
 Ctrl+C. Do not expose it with `--host 0.0.0.0` on a shared network: it has no
 authentication.
 
-### Screenshots
+### Demo and screenshots
 
-All letters shown are synthetic.
+All letters shown are synthetic. The recording is sped up.
+
+![Short demo: pick a letter, see the ranking, preview it in another layout](docs/images/icsel-demo.gif)
 
 The local UI at start-up: pick a sample letter or drop a text-based PDF.
 
