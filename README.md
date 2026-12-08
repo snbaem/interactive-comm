@@ -343,6 +343,32 @@ pytest
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). The tests block network access.
 
+## Scope and possible next steps
+
+**Scope.** AI is deliberately limited here. It labels blocks the rules could not, explains
+weak fits, and optionally names shared-text candidates, proposed layouts, variable fields
+and letter purposes. Rules choose the layout, and the AI step is off unless you turn it on.
+
+**Possible next steps** (ideas, not built and reviewed for practical possibilities.):
+
+- **Identify reusable IC fragments.** Shared-text discovery already finds candidate text
+  across a portfolio of letters, and the `fragments` task names it. Mapping a candidate to
+  a real AEM document fragment has not been checked.
+- **Generate draft IC documents.** Build a draft IC document from the chosen layout and the
+  detected fields. We need to explore the AEM MCP connection to see if draft IC can be created.
+- **Suggest data bindings.** The `fields` task already finds variable fields and suggests
+  names. A next step is to propose a mapping to a form data model, to be reviewed by a person.
+- **Rationalize letter types.** Near-duplicate detection and purpose tagging could point to
+  letters that can be merged into one template with variable content.
+- **Check the generated output.** A preflight check of letter PDFs (page size, margins,
+  embedded fonts, address in the window zone, unresolved placeholders), and a visual check of
+  the rendered page by an image-capable model, which would need its own opt-in because a page
+  image contains letter text.
+- **Test data for edge cases.** Generate payloads with long addresses, many lines, missing
+  fields and multi-page bodies to try a layout before it goes live.
+
+
+
 ## Limitations
 
 - Only text-based PDFs work. Scanned or image-only PDFs are reported, not read
