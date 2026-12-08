@@ -85,6 +85,28 @@ makes no outbound calls unless you turn on the AI step. Uploads and results go t
 Ctrl+C. Do not expose it with `--host 0.0.0.0` on a shared network: it has no
 authentication.
 
+### Demo and screenshots
+
+All letters shown are synthetic. The recording is sped up.
+
+![Short demo: pick a letter, see the ranking, preview it in another layout](docs/images/icsel-demo.gif)
+
+The local UI at start-up: pick a sample letter or drop a text-based PDF.
+
+![icsel start page with sample letters and AI settings](docs/images/initial-view.png)
+
+A weak fit (best score 0.25, below the 0.8 threshold). With AI on, a short explanation says
+what does not fit, and one button per layout previews the letter in that layout. AI output can
+be wrong, so check it against the scores.
+
+![Weak fit with an AI explanation and a button per layout](docs/images/ai-explanation.png)
+
+The source letter with its detected blocks and the layout zones drawn on top, beside the
+sample rendered in the best layout. The sample is a local approximation, not Interactive
+Communications output.
+
+![Source letter with detected blocks beside the sample in the best layout](docs/images/source-and-sample.png)
+
 ## Optional AI step (off by default)
 
 The rules cannot label every block of a real letter: an unlabeled heading, a
